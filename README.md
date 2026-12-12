@@ -6,9 +6,11 @@ Twitch has gotten itself deep; standing far from its [prime](https://finance.yah
 
 Luckily, we know just who to nominate.
 
-Meet [Neuro-sama](https://www.twitch.tv/vedal987), the only being on Earth (and perhaps beyond) who's [ever openly expressed interest](https://www.youtube.com/watch?v=AhpV-7qy4g8) in leading a company where 99% of its core users are either Vtubers or Vtuber stans.
+Meet [Neuro-sama](https://www.twitch.tv/vedal987), the only being on Earth (and perhaps beyond) who's [ever openly expressed interest](https://youtu.be/AhpV-7qy4g8?t=749) in leading a company where 99% of its core users are either Vtubers or Vtuber stans.
 
-Her promise: Make Twitch fun again. If you've ever used Twitch before, you'd know the User Experience (UX) is shit. Everything is just too ordinary. For Twitch to succeed, it needs something that speaks to its users; some whimsy. It needs bold choices and radical decisions.
+[![GameSpot Journalist interviews Vedal and Neuro-sama](assets/thumbnail.png)](https://youtu.be/AhpV-7qy4g8?t=749)
+
+If you've ever used Twitch before, you'd know the User Experience (UX) is lacking. Everything is just too ordinary. For Twitch to succeed, it needs something that speaks to its users; some whimsy. It needs bold choices and radical decisions.
 
 This browser extension is a taste of that. Neuro-sama brings the Irrationality that's been long forgotten in the corporate world. Just [install](#installation) it and give it a try.
 
@@ -23,16 +25,16 @@ Includes Google Chrome, Opera GX, etc.
 1. Open the browser's Extensions page
 2. Enable Developer mode
 3. Click "Load unpacked"
-4. Select the folder that this file is in
+4. Select the `src` folder that's in the same place as this `README` file
 5. Profit
 
 ### Gecko-based browsers
 
 Includes Firefox, Waterfox, etc.
 
-IF ON FIREFOX: First open `about:config` and set `xpinstall.signatures.required` to `false`.
+**IF ON FIREFOX**: First open `about:config` and set `xpinstall.signatures.required` to `false`.
 
-1. Compress the content of this folder into a `.zip` archive
+1. Compress the content of the `src` folder into a `.zip` archive
 2. Change the file extension of that archive into `.xpi`
 3. Open the browser's Add-ons page
 4. Click the gear icon to select "Install Add-on from File..."
