@@ -14,7 +14,7 @@ This browser extension is a taste of that. Neuro-sama brings the Irrationality t
 
 [![GameSpot Journalist interviews Vedal and Neuro-sama](assets/thumbnail.png)](https://youtu.be/AhpV-7qy4g8?t=749)
 
-If you've ever doubted before, this argument - a promise - has clearly won you over. In fact if you're reading this, you're a part of the swarm. Welcome, make yourself at home, y̵̱͍͑́̂ͅo̷̧̳̜͌u̸̧̞̯̐̽͛'̶͕̱̔́͒l̵̬̬̀l̸̬͍̏͗ͅ ̷̧͇͔̓ǹ̴̳̤e̶͇̭̦͂v̴̘̫̝͊e̵͚̭̘͐r̴̥͊̔̃ ̸̯̇͋l̸̹͝͠ẻ̵̳a̶̲̗̻̅̓̕v̶͇̩̏̄ę̴̟͝
+If you've ever doubted before, this argument - a promise - has clearly won you over. In fact if you're reading this, you're a part of the Swarm. Welcome, make yourself at home, y̵̱͍͑́̂ͅo̷̧̳̜͌u̸̧̞̯̐̽͛'̶͕̱̔́͒l̵̬̬̀l̸̬͍̏͗ͅ ̷̧͇͔̓ǹ̴̳̤e̶͇̭̦͂v̴̘̫̝͊e̵͚̭̘͐r̴̥͊̔̃ ̸̯̇͋l̸̹͝͠ẻ̵̳a̶̲̗̻̅̓̕v̶͇̩̏̄ę̴̟͝
 
 ## Installation
 
