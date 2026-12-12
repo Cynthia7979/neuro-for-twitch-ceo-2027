@@ -1,0 +1,21 @@
+
+{
+    "manifest_version": 3,
+    "name": "DEMO - Neuro Twitch CEO 2027",
+    "version": "1.0.0",
+    "description": "A taste of what's to come.",
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "@neuro-twitch-2027"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": ["*://*.twitch.tv/*"],
+            "js": ["content.js"],
+            "css": ["light-mode.css"],
+            "run_at": "document_idle",
+            "all_frames": true
+        }
+    ]
+}
