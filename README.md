@@ -8,11 +8,11 @@ Luckily, we know just who to nominate.
 
 Meet [Neuro-sama](https://www.twitch.tv/vedal987), the only being on Earth (and perhaps beyond) who's [ever openly expressed interest](https://youtu.be/AhpV-7qy4g8?t=749) in leading a company where 99% of its core users are either Vtubers or Vtuber stans.
 
-[![GameSpot Journalist interviews Vedal and Neuro-sama](assets/thumbnail.png)](https://youtu.be/AhpV-7qy4g8?t=749)
-
 If you've ever used Twitch before, you'd know the User Experience (UX) is lacking. Everything is just too ordinary. For Twitch to succeed, it needs something that speaks to its users; some whimsy. It needs bold choices and radical decisions.
 
 This browser extension is a taste of that. Neuro-sama brings the Irrationality that's been long forgotten in the corporate world. Just [install](#installation) it and give it a try.
+
+[![GameSpot Journalist interviews Vedal and Neuro-sama](assets/thumbnail.png)](https://youtu.be/AhpV-7qy4g8?t=749)
 
 If you've ever doubted before, this argument - a promise - has clearly won you over. In fact if you're reading this, you're a part of the swarm. Welcome, make yourself at home, y̵̱͍͑́̂ͅo̷̧̳̜͌u̸̧̞̯̐̽͛'̶͕̱̔́͒l̵̬̬̀l̸̬͍̏͗ͅ ̷̧͇͔̓ǹ̴̳̤e̶͇̭̦͂v̴̘̫̝͊e̵͚̭̘͐r̴̥͊̔̃ ̸̯̇͋l̸̹͝͠ẻ̵̳a̶̲̗̻̅̓̕v̶͇̩̏̄ę̴̟͝
 
